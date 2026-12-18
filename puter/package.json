@@ -1,0 +1,12 @@
+{
+  "name": "personal-agent-puter-service",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@heyputer/puter.js": "latest"
+  }
+}

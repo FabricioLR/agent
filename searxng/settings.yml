@@ -1,0 +1,11 @@
+use_default_settings: true
+
+server:
+  secret_key: "personal-agent-dev-secret-change-in-prod"
+  limiter: false
+  image_proxy: false
+
+search:
+  formats:
+    - html
+    - json

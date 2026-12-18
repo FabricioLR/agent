@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Build & TypeScript cache
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# Local overrides
+*.local

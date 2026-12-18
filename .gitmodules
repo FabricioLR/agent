@@ -1,0 +1,3 @@
+[submodule "mobile"]
+	path = mobile
+	url = git@github.com:FabricioLR/agent-mobile-app.git
