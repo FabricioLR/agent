@@ -1,3 +1,6 @@
 [submodule "mobile"]
 	path = mobile
 	url = git@github.com:FabricioLR/agent-mobile-app.git
+[submodule "desktop"]
+	path = desktop
+	url = git@github.com:FabricioLR/agent-desktop.git
